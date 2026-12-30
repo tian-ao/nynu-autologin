@@ -1,0 +1,14 @@
+# 含明文账号密码，绝对不要提交
+config.json
+
+# 运行日志与诊断信息（可能含个人网络参数）
+autologin.log
+*.log
+diag/
+
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+
+# 附带的便携 Python 解释器，体积大且无需入库
+python/
